@@ -88,7 +88,7 @@
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.muyangplus.top/api?username=muyangplus&hide_title=true&hide_border=true&locale=cn&bg_color=0d1117&text_color=c9d1d9&show_icons=true&include_all_commits=true&line_height=24&icon_color=ffd479&ring_color=73e0a9" alt="GitHub 数据统计" />
-<img height="150" src="https://github-readme-stats.muyangplus.top/api/top-langs/?username=muyangplus&hide_title=true&hide_border=true&locale=cn&bg_color=0d1117&text_color=c9d1d9&layout=compact&langs_count=8" alt="常用语言" />
+<img width="478" src="https://github-readme-stats.muyangplus.top/api?username=muyangplus&hide_title=true&hide_border=true&locale=cn&bg_color=0d1117&text_color=c9d1d9&show_icons=true&include_all_commits=true&line_height=24&icon_color=ffd479&ring_color=73e0a9" alt="GitHub 数据统计" />
+<img width="332" src="https://github-readme-stats.muyangplus.top/api/top-langs/?username=muyangplus&hide_title=true&hide_border=true&locale=cn&bg_color=0d1117&text_color=c9d1d9&layout=compact&langs_count=8" alt="常用语言" />
 
 </div>
