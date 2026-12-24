@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 186" role="img" aria-label="四个生命游戏图案">
+<style>
+text{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+</style>
+<defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#1b222c"/></pattern></defs>
+<rect x=".5" y=".5" width="839" height="185" rx="12" fill="#0d1117" stroke="#2b3440"/>
+<g transform="translate(57 24)"><rect width="110" height="110" fill="url(#grid)"/><path fill="#ffd479" d="M40 40h9v9h-9zM40 50h9v9h-9zM50 40h9v9h-9zM50 50h9v9h-9z"/><text x="55.0" y="142" font-size="20" font-weight="600" fill="#e6edf3" text-anchor="middle">A</text></g><g transform="translate(262 24)"><rect width="110" height="110" fill="url(#grid)"/><path fill="#ffd479" d="M40 50h9v9h-9zM50 50h9v9h-9zM60 50h9v9h-9z"/><text x="55.0" y="142" font-size="20" font-weight="600" fill="#e6edf3" text-anchor="middle">B</text></g><g transform="translate(467 24)"><rect width="110" height="110" fill="url(#grid)"/><path fill="#ffd479" d="M40 60h9v9h-9zM50 40h9v9h-9zM50 60h9v9h-9zM60 50h9v9h-9zM60 60h9v9h-9z"/><text x="55.0" y="142" font-size="20" font-weight="600" fill="#e6edf3" text-anchor="middle">C</text></g><g transform="translate(672 24)"><rect width="110" height="110" fill="url(#grid)"/><path fill="#ffd479" d="M30 30h9v9h-9zM30 40h9v9h-9zM40 30h9v9h-9zM50 60h9v9h-9zM60 50h9v9h-9zM60 60h9v9h-9z"/><text x="55.0" y="142" font-size="20" font-weight="600" fill="#e6edf3" text-anchor="middle">D</text></g>
+</svg>

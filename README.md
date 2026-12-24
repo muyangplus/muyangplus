@@ -12,10 +12,11 @@
 
 ## 🙋 关于我
 
-- 🧭 主要在做：**竞赛 / OI 工具链** · **在线评测与考试系统** · **自动化运营平台** · **跨端小工具**
-- 🌱 同一件事做到第三遍，就想写个工具；工具写顺手了，再做成 AI agent 的插件 / Skill
-- 📦 公开仓库以 TypeScript / Python / C++ 为主，另有若干科研与全栈项目暂未开源
-- 📫 找我：**muyangplus@163.com**（请备注事由）
+<div align="center">
+
+<img width="840" src="./assets/terminal.svg" alt="沐阳先生；竞赛 / OI 工具链 · 在线评测与考试系统 · 自动化运营平台 · 跨端小工具；同一件事做到第三遍，就想写个工具；写顺手了，再做成 AI agent 的插件；TypeScript / Python / C++ 为主，另有若干科研与全栈项目暂未开源；muyangplus@163.com（请备注事由）" />
+
+</div>
 
 ## 🔨 最近在折腾
 
@@ -83,6 +84,40 @@
 <img src="https://img.shields.io/badge/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2-1b222c?style=flat" alt="云服务器部署" />
 <img src="https://img.shields.io/badge/%E6%A0%91%E8%8E%93%E6%B4%BE-1b222c?logo=raspberrypi&logoColor=FFD479" alt="树莓派" />
 <img src="https://img.shields.io/badge/%E5%B7%A5%E4%B8%9A%E4%BA%92%E8%81%94%E7%BD%91%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-1b222c?style=flat" alt="工业互联网平台架构" />
+
+## 🎮 做道题再走
+
+**单选题**：在生命游戏里，下面哪个图案会自己走路？点选项提交。
+
+<div align="center">
+
+<img width="840" src="./assets/quiz.svg" alt="A 是 2×2 的方块，B 是三格横线，C 是五格的箭头形，D 是对角相望的两个小角" />
+
+</div>
+
+<details>
+<summary><b>A</b></summary>
+<br>
+<img width="410" src="./assets/quiz-a.svg" alt="Wrong Answer：方块，纹丝不动，躺平一辈子" />
+</details>
+
+<details>
+<summary><b>B</b></summary>
+<br>
+<img width="410" src="./assets/quiz-b.svg" alt="Wrong Answer：闪光灯，原地转圈，看着很忙" />
+</details>
+
+<details>
+<summary><b>C</b></summary>
+<br>
+<img width="410" src="./assets/quiz-c.svg" alt="Accepted：滑翔机，每 4 代往斜下方走一格" />
+</details>
+
+<details>
+<summary><b>D</b></summary>
+<br>
+<img width="410" src="./assets/quiz-d.svg" alt="Wrong Answer：信标，只会眨眼，不会挪窝" />
+</details>
 
 ## 📊 GitHub 统计
 
