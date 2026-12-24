@@ -125,7 +125,7 @@
 
 <p><img width="840" src="./assets/contributions.svg" alt="最近一年的贡献图，按生命游戏的规则演化" /></p>
 
-<img width="478" src="https://github-readme-stats.muyangplus.top/api?username=muyangplus&hide_title=true&hide_border=true&locale=cn&bg_color=0d1117&text_color=c9d1d9&show_icons=true&include_all_commits=true&line_height=24&icon_color=ffd479&ring_color=73e0a9" alt="GitHub 数据统计" />
-<img width="332" src="https://github-readme-stats.muyangplus.top/api/top-langs/?username=muyangplus&hide_title=true&hide_border=true&locale=cn&bg_color=0d1117&text_color=c9d1d9&layout=compact&langs_count=8" alt="常用语言" />
+<img width="504" src="https://github-readme-stats.muyangplus.top/api?username=muyangplus&custom_title=%E8%B4%A6%E5%8F%B7%E6%95%B0%E6%8D%AE%EF%BC%88%E5%90%AB%E7%A7%81%E6%9C%89%E4%BB%93%E5%BA%93%EF%BC%89&title_color=ffd479&hide=contribs&hide_border=true&locale=cn&bg_color=0d1117&text_color=c9d1d9&show_icons=true&include_all_commits=true&line_height=24&icon_color=ffd479&ring_color=73e0a9" alt="GitHub 数据统计" />
+<img width="310" src="https://github-readme-stats.muyangplus.top/api/top-langs/?username=muyangplus&custom_title=%E4%BB%A3%E7%A0%81%E9%87%8F%E6%9C%80%E5%A4%9A%E7%9A%84%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%E7%A7%81%E6%9C%89%E4%BB%93%E5%BA%93%EF%BC%89&title_color=ffd479&hide=html&hide_border=true&locale=cn&bg_color=0d1117&text_color=c9d1d9&layout=compact&langs_count=8" alt="常用语言" />
 
 </div>

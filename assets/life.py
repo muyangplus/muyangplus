@@ -56,8 +56,11 @@ def path(cells, cell):
     )
 
 
-def animate(cells, cols, rows, cell, label, opening=None):
-    """返回从 cells 开始演化再倒放的 SVG；opening 可替换第 0 代的画法。"""
+def animate(cells, cols, rows, cell, label, opening=None, header=0, caption=None):
+    """返回从 cells 开始演化再倒放的 SVG；opening 可替换第 0 代的画法。
+
+    header 是棋盘上方留给标题的高度，caption(i) 返回第 i 代的标题元素，y 从棋盘顶边算起。
+    """
     frames = [cells]
     for _ in range(GENERATIONS):
         frames.append(evolve(frames[-1], cols, rows))
@@ -83,9 +86,15 @@ def animate(cells, cols, rows, cell, label, opening=None):
         keys = "".join(f"{pct(t)}{{opacity:{v}}}" for t, v in sorted(stops.items()))
         rules.append(f"@keyframes f{i}{{{keys}}}#f{i}{{animation-name:f{i}}}")
         body = opening if opening and i == 0 else f'<path d="{path(cells, cell)}"/>'
-        paths.append(f'<g id="f{i}">{body}</g>')
+        title = caption(i) if caption else ""
+        paths.append(f'<g id="f{i}">{title}{body}</g>')
 
     width, height = cols * cell, rows * cell
+    board = f"""<rect x="{cell}" y="{cell}" width="{width - 2 * cell}" height="{height - 2 * cell}" fill="url(#grid)"/>
+{"".join(paths)}"""
+    if header:
+        board = f'<svg y="{header}" width="{width}" height="{height}" overflow="visible">{board}</svg>'
+        height += header
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-label="{label}">
 <style>
 g{{fill:url(#ink);opacity:0;animation:{total:.2f}s step-end infinite}}
@@ -97,8 +106,7 @@ g{{fill:url(#ink);opacity:0;animation:{total:.2f}s step-end infinite}}
 <pattern id="grid" width="{cell}" height="{cell}" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="{cell - 2}" height="{cell - 2}" fill="#1b222c"/></pattern>
 </defs>
 <rect width="{width}" height="{height}" rx="12" fill="#0d1117"/>
-<rect x="{cell}" y="{cell}" width="{width - 2 * cell}" height="{height - 2 * cell}" fill="url(#grid)"/>
-{"".join(paths)}
+{board}
 </svg>
 """
 
