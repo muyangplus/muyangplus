@@ -34,7 +34,7 @@ def seed():
     }
 
 
-def evolve(cells):
+def evolve(cells, cols, rows):
     around = Counter(
         (x + dx, y + dy)
         for x, y in cells
@@ -45,21 +45,22 @@ def evolve(cells):
     return {
         c
         for c, n in around.items()
-        if (n == 3 or (n == 2 and c in cells)) and 0 <= c[0] < COLS and 0 <= c[1] < ROWS
+        if (n == 3 or (n == 2 and c in cells)) and 0 <= c[0] < cols and 0 <= c[1] < rows
     }
 
 
-def path(cells):
-    size = CELL - 2
+def path(cells, cell):
+    size = cell - 2
     return "".join(
-        f"M{x * CELL + 1} {y * CELL + 1}h{size}v{size}h-{size}z" for x, y in sorted(cells)
+        f"M{x * cell + 1} {y * cell + 1}h{size}v{size}h-{size}z" for x, y in sorted(cells)
     )
 
 
-def main():
-    frames = [seed()]
+def animate(cells, cols, rows, cell, label, opening=None):
+    """返回从 cells 开始演化再倒放的 SVG；opening 可替换第 0 代的画法。"""
+    frames = [cells]
     for _ in range(GENERATIONS):
-        frames.append(evolve(frames[-1]))
+        frames.append(evolve(frames[-1], cols, rows))
 
     # 正放一遍再倒放一遍，首尾都是名字，循环时看不出接缝
     total = HOLD + STEP * (2 * GENERATIONS - 1)
@@ -81,24 +82,29 @@ def main():
             stops[b] = 0
         keys = "".join(f"{pct(t)}{{opacity:{v}}}" for t, v in sorted(stops.items()))
         rules.append(f"@keyframes f{i}{{{keys}}}#f{i}{{animation-name:f{i}}}")
-        paths.append(f'<path id="f{i}" d="{path(cells)}"/>')
+        body = opening if opening and i == 0 else f'<path d="{path(cells, cell)}"/>'
+        paths.append(f'<g id="f{i}">{body}</g>')
 
-    width, height = COLS * CELL, ROWS * CELL
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-label="{TEXT}：一局生命游戏">
+    width, height = cols * cell, rows * cell
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-label="{label}">
 <style>
-path{{fill:url(#ink);opacity:0;animation:{total:.2f}s step-end infinite}}
+g{{fill:url(#ink);opacity:0;animation:{total:.2f}s step-end infinite}}
 {"".join(rules)}
-@media (prefers-reduced-motion:reduce){{path{{animation:none}}#f0{{opacity:1}}}}
+@media (prefers-reduced-motion:reduce){{g{{animation:none}}#f0{{opacity:1}}}}
 </style>
 <defs>
 <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{width}" y2="0"><stop stop-color="#ff8a65"/><stop offset=".5" stop-color="#ffd479"/><stop offset="1" stop-color="#73e0a9"/></linearGradient>
-<pattern id="grid" width="{CELL}" height="{CELL}" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="{CELL - 2}" height="{CELL - 2}" fill="#1b222c"/></pattern>
+<pattern id="grid" width="{cell}" height="{cell}" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="{cell - 2}" height="{cell - 2}" fill="#1b222c"/></pattern>
 </defs>
 <rect width="{width}" height="{height}" rx="12" fill="#0d1117"/>
-<rect x="{CELL}" y="{CELL}" width="{width - 2 * CELL}" height="{height - 2 * CELL}" fill="url(#grid)"/>
+<rect x="{cell}" y="{cell}" width="{width - 2 * cell}" height="{height - 2 * cell}" fill="url(#grid)"/>
 {"".join(paths)}
 </svg>
 """
+
+
+def main():
+    svg = animate(seed(), COLS, ROWS, CELL, f"{TEXT}：一局生命游戏")
     Path(__file__).with_name("life.svg").write_text(svg, encoding="utf-8")
 
 
