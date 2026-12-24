@@ -1,0 +1,36 @@
+name: 更新贡献图动画
+
+on:
+  schedule:
+    - cron: "17 16 * * *" # 北京时间每天 00:17
+  workflow_dispatch:
+  push:
+    paths:
+      - assets/contributions.py
+      - assets/life.py
+      - .github/workflows/contributions.yml
+
+permissions:
+  contents: write
+
+concurrency: contributions-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: 生成动画
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 assets/contributions.py
+      - name: 有变化时提交
+        run: |
+          git add assets/contributions.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: 更新贡献图动画"
+          git pull --rebase
+          git push

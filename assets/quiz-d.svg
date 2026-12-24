@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 150" role="img" aria-label="Wrong Answer：信标，只会眨眼，不会挪窝">
+<style>
+text{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}.f{opacity:0;animation:f 0.64s step-end infinite}@keyframes f{0%{opacity:1}50.0000%{opacity:0}}@media (prefers-reduced-motion:reduce){.f{animation:none}.f0{opacity:1}}
+</style>
+<defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#1b222c"/></pattern></defs>
+<rect x=".5" y=".5" width="409" height="149" rx="12" fill="#0d1117" stroke="#2b3440"/>
+<g transform="translate(24 20)"><rect width="110" height="110" fill="url(#grid)"/><g fill="#ff8a65"><path class="f f0" style="animation-delay:0.00s" d="M30 30h9v9h-9zM30 40h9v9h-9zM40 30h9v9h-9zM50 60h9v9h-9zM60 50h9v9h-9zM60 60h9v9h-9z"/><path class="f f1" style="animation-delay:0.32s" d="M30 30h9v9h-9zM30 40h9v9h-9zM40 30h9v9h-9zM40 40h9v9h-9zM50 50h9v9h-9zM50 60h9v9h-9zM60 50h9v9h-9zM60 60h9v9h-9z"/></g></g><text x="160" y="58" font-size="22" font-weight="700" fill="#ff8a65">Wrong Answer</text><text x="160" y="88" font-size="16" fill="#e6edf3">D. 信标</text><text x="160" y="114" font-size="14" fill="#9aa4af">只会眨眼，不会挪窝</text>
+</svg>
