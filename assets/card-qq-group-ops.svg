@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 116" role="img" aria-label="QQ Group Ops：群管理员的替身">
+<style>
+text{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.blink{animation:blink 2.4s step-end infinite}
+@keyframes blink{0%{opacity:1}75%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.blink{animation:none}}
+</style>
+<rect x=".5" y=".5" width="409" height="115" rx="12" fill="#0d1117" stroke="#2b3440"/>
+<g transform="translate(24 25)" fill="#a3dd95"><path d="M30 6h5v5h-5zM6 12h5v5h-5zM12 12h5v5h-5zM18 12h5v5h-5zM24 12h5v5h-5zM30 12h5v5h-5zM36 12h5v5h-5zM42 12h5v5h-5zM48 12h5v5h-5zM54 12h5v5h-5zM6 18h5v5h-5zM54 18h5v5h-5zM0 24h5v5h-5zM6 24h5v5h-5zM54 24h5v5h-5zM60 24h5v5h-5zM0 30h5v5h-5zM6 30h5v5h-5zM54 30h5v5h-5zM60 30h5v5h-5zM6 36h5v5h-5zM54 36h5v5h-5zM6 42h5v5h-5zM24 42h5v5h-5zM30 42h5v5h-5zM36 42h5v5h-5zM54 42h5v5h-5zM6 48h5v5h-5zM12 48h5v5h-5zM18 48h5v5h-5zM24 48h5v5h-5zM30 48h5v5h-5zM36 48h5v5h-5zM42 48h5v5h-5zM48 48h5v5h-5zM54 48h5v5h-5zM18 54h5v5h-5zM42 54h5v5h-5zM12 60h5v5h-5zM18 60h5v5h-5zM24 60h5v5h-5zM36 60h5v5h-5zM42 60h5v5h-5zM48 60h5v5h-5z"/><path opacity=".35" d=""/><path class="blink" d="M30 0h5v5h-5zM18 24h5v5h-5zM24 24h5v5h-5zM36 24h5v5h-5zM42 24h5v5h-5zM18 30h5v5h-5zM24 30h5v5h-5zM36 30h5v5h-5zM42 30h5v5h-5z"/></g>
+<text x="112" y="42" font-size="18" font-weight="600" fill="#a3dd95">QQ Group Ops</text>
+<text x="112" y="67" font-size="15" fill="#e6edf3">群管理员的替身</text>
+<text x="112" y="91" font-size="13" fill="#9aa4af">入群审批、内容审核、活动报名</text>
+</svg>

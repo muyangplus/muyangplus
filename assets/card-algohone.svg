@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 116" role="img" aria-label="算砚 AlgoHone：出题人的磨刀石">
+<style>
+text{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.blink{animation:blink 2.4s step-end infinite}
+@keyframes blink{0%{opacity:1}75%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.blink{animation:none}}
+</style>
+<rect x=".5" y=".5" width="409" height="115" rx="12" fill="#0d1117" stroke="#2b3440"/>
+<g transform="translate(24 25)" fill="#ffb26b"><path d="M0 0h5v5h-5zM6 0h5v5h-5zM12 0h5v5h-5zM18 0h5v5h-5zM24 0h5v5h-5zM30 0h5v5h-5zM36 0h5v5h-5zM42 0h5v5h-5zM48 0h5v5h-5zM54 0h5v5h-5zM60 0h5v5h-5zM0 6h5v5h-5zM18 6h5v5h-5zM42 6h5v5h-5zM60 6h5v5h-5zM0 12h5v5h-5zM12 12h5v5h-5zM18 12h5v5h-5zM24 12h5v5h-5zM60 12h5v5h-5zM0 18h5v5h-5zM18 18h5v5h-5zM42 18h5v5h-5zM60 18h5v5h-5zM0 24h5v5h-5zM6 24h5v5h-5zM12 24h5v5h-5zM18 24h5v5h-5zM24 24h5v5h-5zM30 24h5v5h-5zM36 24h5v5h-5zM42 24h5v5h-5zM48 24h5v5h-5zM54 24h5v5h-5zM60 24h5v5h-5zM0 30h5v5h-5zM18 30h5v5h-5zM42 30h5v5h-5zM60 30h5v5h-5zM0 36h5v5h-5zM12 36h5v5h-5zM18 36h5v5h-5zM24 36h5v5h-5zM42 36h5v5h-5zM60 36h5v5h-5zM0 42h5v5h-5zM18 42h5v5h-5zM60 42h5v5h-5zM0 48h5v5h-5zM12 48h5v5h-5zM18 48h5v5h-5zM24 48h5v5h-5zM42 48h5v5h-5zM60 48h5v5h-5zM0 54h5v5h-5zM18 54h5v5h-5zM36 54h5v5h-5zM42 54h5v5h-5zM48 54h5v5h-5zM60 54h5v5h-5zM0 60h5v5h-5zM6 60h5v5h-5zM12 60h5v5h-5zM18 60h5v5h-5zM24 60h5v5h-5zM30 60h5v5h-5zM36 60h5v5h-5zM42 60h5v5h-5zM48 60h5v5h-5zM54 60h5v5h-5zM60 60h5v5h-5z"/><path opacity=".35" d=""/><path class="blink" d="M36 12h5v5h-5zM42 12h5v5h-5zM48 12h5v5h-5zM36 42h5v5h-5zM42 42h5v5h-5zM48 42h5v5h-5z"/></g>
+<text x="112" y="42" font-size="18" font-weight="600" fill="#ffb26b">算砚 AlgoHone</text>
+<text x="112" y="67" font-size="15" fill="#e6edf3">出题人的磨刀石</text>
+<text x="112" y="91" font-size="13" fill="#9aa4af">和 AI agent 一起出题、造数据、打包</text>
+</svg>

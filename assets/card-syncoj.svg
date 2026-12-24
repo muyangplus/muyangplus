@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 116" role="img" aria-label="SyncOJ：考生只管写题，代码自己交卷">
+<style>
+text{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.blink{animation:blink 2.4s step-end infinite}
+@keyframes blink{0%{opacity:1}75%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.blink{animation:none}}
+</style>
+<rect x=".5" y=".5" width="409" height="115" rx="12" fill="#0d1117" stroke="#2b3440"/>
+<g transform="translate(24 25)" fill="#ffd479"><path d="M0 0h5v5h-5zM18 0h5v5h-5zM24 0h5v5h-5zM42 0h5v5h-5zM48 0h5v5h-5zM0 6h5v5h-5zM18 6h5v5h-5zM24 6h5v5h-5zM42 6h5v5h-5zM48 6h5v5h-5zM0 12h5v5h-5zM6 12h5v5h-5zM12 12h5v5h-5zM30 12h5v5h-5zM36 12h5v5h-5zM0 18h5v5h-5zM6 18h5v5h-5zM12 18h5v5h-5zM30 18h5v5h-5zM36 18h5v5h-5zM0 24h5v5h-5zM18 24h5v5h-5zM24 24h5v5h-5zM42 24h5v5h-5zM48 24h5v5h-5zM0 30h5v5h-5zM18 30h5v5h-5zM24 30h5v5h-5zM42 30h5v5h-5zM48 30h5v5h-5zM0 36h5v5h-5zM0 42h5v5h-5zM0 48h5v5h-5zM0 54h5v5h-5zM0 60h5v5h-5z"/><path opacity=".35" d="M6 0h5v5h-5zM12 0h5v5h-5zM30 0h5v5h-5zM36 0h5v5h-5zM6 6h5v5h-5zM12 6h5v5h-5zM30 6h5v5h-5zM36 6h5v5h-5zM18 12h5v5h-5zM24 12h5v5h-5zM42 12h5v5h-5zM48 12h5v5h-5zM18 18h5v5h-5zM24 18h5v5h-5zM42 18h5v5h-5zM48 18h5v5h-5zM6 24h5v5h-5zM12 24h5v5h-5zM30 24h5v5h-5zM36 24h5v5h-5zM6 30h5v5h-5zM12 30h5v5h-5zM30 30h5v5h-5zM36 30h5v5h-5z"/><path class="blink" d=""/></g>
+<text x="112" y="42" font-size="18" font-weight="600" fill="#ffd479">SyncOJ</text>
+<text x="112" y="67" font-size="15" fill="#e6edf3">考生只管写题，代码自己交卷</text>
+<text x="112" y="91" font-size="13" fill="#9aa4af">编程考试与竞赛模拟的同步评测</text>
+</svg>
