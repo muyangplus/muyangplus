@@ -6,7 +6,7 @@
 
 **全栈开发 · AI 与图像处理 · 竞赛 / OI 工具链**
 
-🌐 [博客](https://www.muyangplus.top) ｜ 📖 [关于我](https://www.muyangplus.top/about) ｜ 📺 [B 站](https://space.bilibili.com/313199379) ｜ 📧 [muyangplus@163.com](mailto:muyangplus@163.com)
+🌐 [博客](https://www.muyangplus.top) ｜ 🧩 [项目](https://www.muyangplus.top/projects/) ｜ 📖 [关于我](https://www.muyangplus.top/about) ｜ 📺 [B 站](https://space.bilibili.com/313199379) ｜ 📧 [muyangplus@163.com](mailto:muyangplus@163.com)
 
 </div>
 
