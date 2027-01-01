@@ -6,7 +6,7 @@
 
 **全栈开发 · AI 与图像处理 · 竞赛 / OI 工具链**
 
-🌐 [博客](https://www.muyangplus.top) ｜ 🧩 [项目](https://www.muyangplus.top/projects/) ｜ 📖 [关于我](https://www.muyangplus.top/about) ｜ 📺 [B 站](https://space.bilibili.com/313199379) ｜ 📧 [muyangplus@163.com](mailto:muyangplus@163.com)
+🌐 [博客](https://www.muyangplus.top) ｜ 🧩 [项目](https://www.muyangplus.top/projects/) ｜ 📖 [关于我](https://www.muyangplus.top/about/) ｜ 📺 [B 站](https://space.bilibili.com/313199379) ｜ 📧 [muyangplus@163.com](mailto:muyangplus@163.com)
 
 </div>
 
@@ -24,14 +24,14 @@
 
 <a href="https://github.com/muyangplus/dawn-tick"><img width="410" src="./assets/card-dawn-tick.svg" alt="晓刻 DawnTick：替你记着下节课在哪。课表提醒 · Windows / Android / Web" /></a>
 <a href="https://github.com/muyangplus/algohone"><img width="410" src="./assets/card-algohone.svg" alt="算砚 AlgoHone：出题人的磨刀石。和 AI agent 一起出题、造数据、打包" /></a>
-<a href="https://github.com/muyangplus/syncoj"><img width="410" src="./assets/card-syncoj.svg" alt="SyncOJ：考生只管写题，代码自己交卷。编程考试与竞赛模拟的同步评测" /></a>
+<a href="https://github.com/muyangplus/algogauge"><img width="410" src="./assets/card-algogauge.svg" alt="算衡 AlgoGauge：考生只管写题，代码自己交卷。编程考试与竞赛模拟的同步评测" /></a>
 <a href="https://github.com/muyangplus/inkcraft"><img width="410" src="./assets/card-inkcraft.svg" alt="墨迹工坊 InkCraft：让写字机写出你的字。Word / PDF 变手写笔迹，自带仿真机" /></a>
 <a href="https://github.com/muyangplus/qq-group-ops"><img width="410" src="./assets/card-qq-group-ops.svg" alt="QQ Group Ops：群管理员的替身。入群审批、内容审核、活动报名" /></a>
 <a href="https://github.com/muyangplus/slurm-train-skill"><img width="410" src="./assets/card-slurm-train-skill.svg" alt="SLURM Train Skill：炼丹炉旁的值班员。提交、监控、回收集群上的训练作业" /></a>
 
 <a href="https://github.com/muyangplus/dawn-tick/releases/latest"><img src="https://img.shields.io/github/v/release/muyangplus/dawn-tick?label=%E6%99%93%E5%88%BB&labelColor=1b222c&color=FF8A65" alt="晓刻 最新版本" /></a>
 <a href="https://github.com/muyangplus/algohone/releases/latest"><img src="https://img.shields.io/github/v/release/muyangplus/algohone?label=%E7%AE%97%E7%A0%9A&labelColor=1b222c&color=FFB26B" alt="算砚 最新版本" /></a>
-<a href="https://github.com/muyangplus/syncoj/releases/latest"><img src="https://img.shields.io/github/v/release/muyangplus/syncoj?label=SyncOJ&labelColor=1b222c&color=FFD479" alt="SyncOJ 最新版本" /></a>
+<a href="https://github.com/muyangplus/algogauge/releases/latest"><img src="https://img.shields.io/github/v/release/muyangplus/algogauge?label=%E7%AE%97%E8%A1%A1&labelColor=1b222c&color=FFD479" alt="算衡 最新版本" /></a>
 <a href="https://github.com/muyangplus/inkcraft/releases/latest"><img src="https://img.shields.io/github/v/release/muyangplus/inkcraft?label=%E5%A2%A8%E8%BF%B9%E5%B7%A5%E5%9D%8A&labelColor=1b222c&color=D3D982" alt="墨迹工坊 最新版本" /></a>
 <a href="https://github.com/muyangplus/qq-group-ops/releases/latest"><img src="https://img.shields.io/github/v/release/muyangplus/qq-group-ops?label=QQ%20Group%20Ops&labelColor=1b222c&color=A3DD95" alt="QQ Group Ops 最新版本" /></a>
 
