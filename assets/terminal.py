@@ -10,7 +10,7 @@ TYPE, PAUSE = 0.07, 0.5  # 每个字符的秒数、每条命令之间的停顿
 
 SESSION = [
     ("whoami", "沐阳先生"),
-    ("cat focus.txt", "竞赛 / OI 工具链 · 在线评测与考试系统 · 自动化运营平台 · 跨端小工具"),
+    ("cat focus.txt", "竞赛 / OI 工具链 · 评测与教学平台 · 网站后台框架 · 群运营 · 跨端小工具"),
     ("cat habit.txt", "同一件事做到第三遍，就想写个工具；写顺手了，再做成 AI agent 的插件"),
     ("ls repos/", "TypeScript / Python / C++ 为主，另有若干科研与全栈项目暂未开源"),
     ("./contact", "muyangplus@163.com（请备注事由）"),
