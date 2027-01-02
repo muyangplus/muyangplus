@@ -1,4 +1,4 @@
-name: 更新贡献图动画
+name: 更新贡献图和统计卡片
 
 on:
   schedule:
@@ -8,6 +8,7 @@ on:
     paths:
       - assets/contributions.py
       - assets/life.py
+      - assets/stats.py
       - .github/workflows/contributions.yml
 
 permissions:
@@ -25,12 +26,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 assets/contributions.py
+      - name: 更新统计卡片
+        if: ${{ !cancelled() }}
+        run: python3 assets/stats.py
       - name: 有变化时提交
+        if: ${{ !cancelled() }} # 一张图失败时，其他图照常更新
         run: |
-          git add assets/contributions.svg
+          git add assets/contributions.svg assets/stats.svg assets/top-langs.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: 更新贡献图动画"
+          git commit -m "chore: 更新贡献图和统计卡片"
           git pull --rebase
           git push
