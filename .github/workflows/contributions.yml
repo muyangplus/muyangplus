@@ -21,13 +21,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: 生成动画
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 assets/contributions.py
       - name: 更新统计卡片
         if: ${{ !cancelled() }}
+        env:
+          STATS_TOKENS: ${{ secrets.STATS_TOKENS }} # 每行一个只读令牌
         run: python3 assets/stats.py
       - name: 有变化时提交
         if: ${{ !cancelled() }} # 一张图失败时，其他图照常更新
